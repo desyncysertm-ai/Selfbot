@@ -1,0 +1,5 @@
+// Add Discord user IDs here, one per line
+// Example:
+// 123456789012345678
+// 987654321098765432
+966830439862009876
